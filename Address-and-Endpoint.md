@@ -1,0 +1,5 @@
+In the Satoshi client there are some confusion to the term Address. The original CAddress is defined as a ip address and port a time for its maturity. A pair of address and port are normally termed en endpoint, and hence the CAddress class has been renamed to Endpoint. Further, the new Endpoint class has been made a decedent of boost::ip::tcp::endpoint, as most of the functionality of the former CAddress class was already provided by the boost class. In fact the only thing missing was the time of last use.
+
+The IPv6 aspects of the CAddress was not implemented, but in boost::ip::tcp::endpoint they are already present. However, this functionality has not yet been propagated to the Endpoint interface.
+
+Note: The Address now solely denotes the "BitcoinAddress" or more precisely the ChainAddress and the "raw" Address, i.e. a uint160 made from a SHA256 and a RIPEMD160 of some data, most notably a ECC public key. 
