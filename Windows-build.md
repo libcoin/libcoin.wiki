@@ -1,0 +1,3 @@
+Building software on windows is a bit difficult as there is no such thing as a standardized developer setup, or standard location of include and library files. However, the procedure is as follows:
+1. Download and install OpenSSL. A binary install exists, unless you want to play with OpenSSL it is suggested to use this.
+2. Download and build boost. (ad-hoc) Default location for boost on windows is C:\boost. Things will go smoother if you use this.
