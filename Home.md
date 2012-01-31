@@ -1,1 +1,1 @@
-Welcome to the libbtc wiki!
+Welcome to the libcoin wiki!
