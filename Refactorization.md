@@ -17,14 +17,20 @@ The `coin` library defines the basic classes [`Coin`](http://github.com/ceptacle
 
 # coinChain
 The `coinChain` library maintains the block chain through the peer-to-peer network. The abstract class `Chain` defines the parameters of the chain (most notably bitcoin) to be maintained. Important classes in `coinChain` are:
+
 * `Node`: This is most likely the only interface you need to think about. From `Node` you can query the block chain, insert new transactions and blocks, and get notified on transaction and block events. `Node` keeps, through `PeerManager` a list of `Peer`s that are the abstraction of the peers in the p2p network (`Peer` has some similarities to the Satoshi client `CNode` class).
+
 * `BlockChain`: The interface to the block chain. It is accessible from the `Node` class as `const` for querying the chain. And through the `Node::post` methods for transaction and block insertion. The `BlockChain` uses the same database and file setup as the Satoshi client.
+
 * `Endpoint`: see [Address and Endpoint](http://github.com/ceptacle/libcoin/wiki/Address-and-Endpoint)
+
 * `Filter`: The filter classes filters and processes the incoming network stream and are each responsible for e.g. `Transaction`s, `Block`s and `Endpoint`s.
 
 # coinHTTP
 The `coinHTTP` class support the JSON RPC 2.0 interface and can act both as web service (through POST) and as content server (through GET). This makes it easy to build a block explorer - examples pending... The most important class if you want to extend bitcoind functionality is:
+
 * `Method` Inherit from this and register it in the `Server`. The `Method` class support automatic naming from the class name.
+
 * `Server` is the HTTP daemon. It processes requests and supports HTTP Basic Auth as well as TLS/SSL secure connections.
 
 # coinWallet
