@@ -10,4 +10,6 @@ In libcoin, the Satoshi client code has been completely [refactored](http://gith
 
 libcoin is [chain agnostic](http://github.com/ceptacle/libcoin/wiki/Chain-Agnosticity), all chain (bitcoin, testnet, namecoin, litecoin, ...) specific settings are maintained from a single class (`Chain`) and hence experiments with chain settings, mining, security and digital currencies for research and educational purposes are easily accessible. See the _ponzicoin_ example for how you define your own chain.
 
+The [build](http://github.com/ceptacle/libcoin/wiki/Building) system of libcoin is based on [CMake](http://www.cmake.org) and supports builds of static and dynamic libraries on Linux, Mac OS X, and Windows. 
+
 The libcoin license is LGPL v. 3. This mean that you can use it in open source as well as in commercial projects, but improvements should go back into the libcoin library.
