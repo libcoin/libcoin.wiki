@@ -2,6 +2,10 @@ libcoin is a crypto currency library based on the bitcoin/bitcoin "Satoshi" clie
 
 ***
 
+_Follow libcoin on [Twitter](http://twitter.com/libcoin)_
+
+***
+
 libcoin maintains a version of `bitcoind` that is 100% compatible drop-in replacement of the bitcoin/`bitcoind` client: You can use it on the same computer on the same files and you can call it with the same scripts. **And** you can easily extend it without touching the basic bitcoin source files.
 
 The libcoin/`bitcoind` client downloads the entire block chain **3.5 times faster** than the bitcoin/`bitcoind` client. This is less than 90 minutes on a modern laptop!
