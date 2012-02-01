@@ -1,4 +1,5 @@
 libcoin consists of 5 core libraries:
+
 * `coin`
 
 * `coinChain`
