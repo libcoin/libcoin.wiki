@@ -8,6 +8,6 @@ The libcoin/`bitcoind` client downloads the entire block chain **3.5 times faste
 
 In libcoin, the Satoshi client code has been completely refactored, properly encapsulating classes, removing all globals, moving from threads and mutexes to a pure asynchronous approach. Functionalities have been divided into logical units and libraries, minimizing dependencies for e.g. thin clients.
 
-libcoin is chain agnostic, all chain (bitcoin, testnet, namecoin, litecoin, ...) specific settings are maintained from a single class (`Chain`) and hence experiments with chain settings, mining, security and digital currencies for research and educational purposes are easily accessible. See the _ponzicoin_ example for how you define your own chain.
+libcoin is [chain agnostic](http://github.com/ceptacle/libcoin/wiki/Chain-Agnosticity), all chain (bitcoin, testnet, namecoin, litecoin, ...) specific settings are maintained from a single class (`Chain`) and hence experiments with chain settings, mining, security and digital currencies for research and educational purposes are easily accessible. See the _ponzicoin_ example for how you define your own chain.
 
 The libcoin license is LGPL v. 3. This mean that you can use it in open source as well as in commercial projects, but improvements should go back into the libcoin library.
