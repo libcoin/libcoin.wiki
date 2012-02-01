@@ -12,7 +12,7 @@ The procedure is as follows:
 
 3. Download and install Oracle Berkeley DB ( http://www.oracle.com/technetwork/database/berkeleydb/downloads/index.html ). Again choose standard location.
 
-4. Choose a good folder location for you libcoin endeavor (mine is obviously ~/Development/ceptacle/) right click here from a windows explorer and choose git bash (git is so much nicer from the command line). Write: {git clone git://github.com/ceptacle/libcoin.git} or go to http://github.com/ceptacle/libcoin and download and extract the zip file.
+4. Choose a good folder location for you libcoin endeavor (mine is obviously ~/Development/ceptacle/) right click here from a windows explorer and choose git bash (git is so much nicer from the command line). Write: `git clone git://github.com/ceptacle/libcoin.git` or go to http://github.com/ceptacle/libcoin and download and extract the zip file.
 
 5. Start CMake. Choose the folder from 4. (for me that is ~/Development/ceptacle/libcoin) both for source and binaries. Press configure. Everything should be found automatically. If not, help CMake find e.g. the Berkeley DB library (should be in C:\Program Files\Oracle\Berkeley DB 11gR2 5.3.15\lib\libdb53.lib if you followed the steps above).
 
