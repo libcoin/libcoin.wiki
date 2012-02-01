@@ -1,8 +1,12 @@
 libcoin consists of 5 core libraries:
 * `coin`
+
 * `coinChain`
+
 * `coinHTTP`
+
 * `coinWallet`
+
 * `coinMine`
 
 A minimal thin client can be build from `coin` alone, a minimal p2p client from `coin` and `coinChain`. If you want to use the Satoshi client style wallet include coinWallet and if you want JSON-RPC 2.0 include `coinHTTP`. Finally, if you want to mine use the `coinMine` library, where you can easily include you own optimized miner.
