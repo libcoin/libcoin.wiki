@@ -13,7 +13,7 @@ libcoin consists of 5 core libraries:
 A minimal thin client can be build from `coin` alone, a minimal p2p client from `coin` and `coinChain`. If you want to use the Satoshi client style wallet include coinWallet and if you want JSON-RPC 2.0 include `coinHTTP`. Finally, if you want to mine use the `coinMine` library, where you can easily include you own optimized miner.
 
 # coin
-The `coin` library defines the basic classes [[`Coin`|What is a Coin ?]], `Transaction`, [`Address`][Address and ChainAddress], `Asset`, and `Block`. As well as the classes inherited from the bitcoin project. coin only depends on OpenSSL and Boost, however, it is the goal to offer a building solution for ECDSA and BIGNUM to avoid the dependency on OpenSSL.
+The `coin` library defines the basic classes [[`Coin`|What is a Coin ?]], `Transaction`, [[`Address`|Address and ChainAddress]], `Asset`, and `Block`. As well as the classes inherited from the bitcoin project. coin only depends on OpenSSL and Boost, however, it is the goal to offer a building solution for ECDSA and BIGNUM to avoid the dependency on OpenSSL.
 
 # coinChain
 The `coinChain` library maintains the block chain through the peer-to-peer network. The abstract class `Chain` defines the parameters of the chain (most notably bitcoin) to be maintained. Important classes in `coinChain` are:
@@ -22,7 +22,7 @@ The `coinChain` library maintains the block chain through the peer-to-peer netwo
 
 * `BlockChain`: The interface to the block chain. It is accessible from the `Node` class as `const` for querying the chain. And through the `Node::post` methods for transaction and block insertion. The `BlockChain` uses the same database and file setup as the Satoshi client.
 
-* `Endpoint`: see [Address and Endpoint][Address and Endpoint]
+* `Endpoint`: see [[Address and Endpoint|Address and Endpoint]]
 
 * `Filter`: The filter classes filters and processes the incoming network stream and are each responsible for e.g. `Transaction`s, `Block`s and `Endpoint`s.
 
