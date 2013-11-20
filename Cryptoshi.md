@@ -1,0 +1,3 @@
+The cryptoshi client is a client using directly the libcoin database. Further, it introduces a MVC view to bitcoin and alt coin wallets here known as accounts. You can hence directly manipulate different wallet structures ranging from single key accounts to complex deterministic accounts including multi sig accounts for cold wallet storage.
+
+Cryptoshi introduces new formats for private and public keys building directly on the openssl ec keys. A .... to be continued
