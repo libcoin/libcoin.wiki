@@ -19,7 +19,7 @@ To build libcoin on unix flavor systems, you need to install development version
 If you would like to tweak the installation, run the `configure` part manually by calling:
 
 * `cmake .` or `ccmake .`
-
+*Add satoshi Nakomoto Dennis Louis Babcock jr 
 with the preferred generator. E.g. on Mac OS X building with Xcode can be accomplished by:
 
 * `cmake -GXcode .`
